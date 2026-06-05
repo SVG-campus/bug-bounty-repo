@@ -1,0 +1,408 @@
+[
+    {
+        "timestamp": "2026-03-05 10:27:30",
+        "handle": "mavenlink",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:27:31",
+        "handle": "wordpress",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:27:31",
+        "handle": "vimeo",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:27:32",
+        "handle": "linkedin",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:27:33",
+        "handle": "priceline",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:36:08",
+        "handle": "concretecms",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:36:19",
+        "handle": "x",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:36:29",
+        "handle": "basecamp",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:36:40",
+        "handle": "slack",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:36:51",
+        "handle": "tinder",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:38:21",
+        "handle": "publitas",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:38:31",
+        "handle": "coinbase",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:38:42",
+        "handle": "automattic",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:38:53",
+        "handle": "att",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:39:03",
+        "handle": "khanacademy",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:39:31",
+        "handle": "irccloud",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:39:41",
+        "handle": "iandunn-projects",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:39:52",
+        "handle": "stopthehacker",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:40:02",
+        "handle": "glassdoor",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:40:13",
+        "handle": "urbandictionary",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:02",
+        "handle": "security",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:03",
+        "handle": "phabricator",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:03",
+        "handle": "rails",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:04",
+        "handle": "django",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:05",
+        "handle": "cloudflare",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:16",
+        "handle": "mavenlink",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:16",
+        "handle": "wordpress",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:17",
+        "handle": "vimeo",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:18",
+        "handle": "linkedin",
+        "ai_score": 76.24,
+        "status": "SUBMITTED",
+        "report_id": "DRY-RUN-ID"
+    },
+    {
+        "timestamp": "2026-03-05 10:41:18",
+        "handle": "priceline",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:19",
+        "handle": "concretecms",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:20",
+        "handle": "x",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:21",
+        "handle": "basecamp",
+        "ai_score": 76.24,
+        "status": "SUBMITTED",
+        "report_id": "DRY-RUN-ID"
+    },
+    {
+        "timestamp": "2026-03-05 10:41:21",
+        "handle": "slack",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:22",
+        "handle": "tinder",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:23",
+        "handle": "publitas",
+        "ai_score": 76.24,
+        "status": "SUBMITTED",
+        "report_id": "DRY-RUN-ID"
+    },
+    {
+        "timestamp": "2026-03-05 10:41:24",
+        "handle": "coinbase",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:24",
+        "handle": "automattic",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:25",
+        "handle": "att",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:25",
+        "handle": "khanacademy",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:32",
+        "handle": "irccloud",
+        "ai_score": 76.24,
+        "status": "SUBMITTED",
+        "report_id": "DRY-RUN-ID"
+    },
+    {
+        "timestamp": "2026-03-05 10:41:33",
+        "handle": "iandunn-projects",
+        "ai_score": 76.24,
+        "status": "SUBMITTED",
+        "report_id": "DRY-RUN-ID"
+    },
+    {
+        "timestamp": "2026-03-05 10:41:33",
+        "handle": "stopthehacker",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:34",
+        "handle": "glassdoor",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 10:41:35",
+        "handle": "urbandictionary",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 20:29:23",
+        "handle": "security",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 20:29:29",
+        "handle": "phabricator",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 20:29:35",
+        "handle": "rails",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 20:29:41",
+        "handle": "django",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 20:34:05",
+        "handle": "cloudflare",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-05 20:34:11",
+        "handle": "mavenlink",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-06 09:20:25",
+        "handle": "wordpress",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-06 09:31:28",
+        "handle": "vimeo",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-06 09:35:38",
+        "handle": "linkedin",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-06 09:49:39",
+        "handle": "priceline",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-06 09:49:44",
+        "handle": "concretecms",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-06 09:55:16",
+        "handle": "x",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    },
+    {
+        "timestamp": "2026-03-06 10:05:57",
+        "handle": "basecamp",
+        "ai_score": 76.24,
+        "status": "FALSE_POSITIVE",
+        "report_id": null
+    }
+]

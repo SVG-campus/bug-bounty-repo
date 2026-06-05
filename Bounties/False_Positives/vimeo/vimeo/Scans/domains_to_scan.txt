@@ -1,0 +1,11 @@
+www.vimeo.com
+player.vimeo.com
+api.vimeo.com
+vimeopro.com
+checkout.vimeo.com
+vhx.tv
+embed.vhx.tv
+api.vhx.tv
+magisto.com,www.magisto.com
+staging.magisto.com
+applause1.magisto.com

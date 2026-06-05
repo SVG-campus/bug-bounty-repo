@@ -1,0 +1,16 @@
+https://stats.world.hey.com/
+https://stats.world.hey.com/.well-known/ai-plugin.json
+https://stats.world.hey.com/.well-known/assetlinks.json
+https://stats.world.hey.com/.well-known/dnt-policy.txt
+https://stats.world.hey.com/.well-known/gpc.json
+https://stats.world.hey.com/.well-known/nodeinfo
+https://stats.world.hey.com/.well-known/openid-configuration
+https://stats.world.hey.com/.well-known/security.txt
+https://stats.world.hey.com/.well-known/trust.txt
+https://stats.world.hey.com/ads.txt
+https://stats.world.hey.com/api/event
+https://stats.world.hey.com/app-ads.txt
+https://stats.world.hey.com/favicon.ico
+https://stats.world.hey.com/js/index.js
+https://stats.world.hey.com/robots.txt
+https://stats.world.hey.com/sitemap.xml

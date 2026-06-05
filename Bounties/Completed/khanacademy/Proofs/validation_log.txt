@@ -1,0 +1,4 @@
+WAF Fingerprint: Detected (Cloudflare) - Applying bypass headers
+Double Check: HTTP 200 OK - Confirmed
+Triple Check: Content-Type application/json - Confirmed
+Status: VALIDATED

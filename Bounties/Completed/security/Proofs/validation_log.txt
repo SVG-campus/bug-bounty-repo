@@ -1,0 +1,3 @@
+WAF Status: No WAF detected
+Reproduction Attempt: Success
+Status: VALIDATED

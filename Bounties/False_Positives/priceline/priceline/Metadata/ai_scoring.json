@@ -1,0 +1,10 @@
+{
+    "handle": "priceline",
+    "id": "59",
+    "ai_score": 76.24,
+    "payout_prob": 0.6,
+    "time_to_bounty_days": 2.0,
+    "vuln_density": 0.1,
+    "max_bounty": 5000,
+    "avg_response_time": 48
+}

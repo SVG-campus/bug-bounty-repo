@@ -1,0 +1,10 @@
+http://pcln10ny.corp.priceline.com/
+http://pcln10ny.corp.priceline.com/favicon.ico
+https://pcln10ny.corp.priceline.com/robots.txt
+https://pcln10ny.corp.priceline.com/vpn/index.html
+http://ny-in.corp.priceline.com/
+https://ny-in.corp.priceline.com/my.logout.php3?errorcode=19
+https://ny-in.corp.priceline.com/my.logout.php3?errorcode=20
+https://ny-in.corp.priceline.com/my.policy
+https://ny-in.corp.priceline.com/robots.txt
+https://ny-in.corp.priceline.com/vdesk/hangup.php3
